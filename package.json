@@ -1,0 +1,52 @@
+{
+  "name": "korean-web-extract",
+  "version": "1.0.0",
+  "description": "CSS 선택자나 자연어로 원하는 값만 뽑고, 페이지 변경과 상품 가격 변동을 비교하는 Node.js 라이브러리 | Extract fields with CSS selectors or natural language, then diff pages and watch product prices.",
+  "keywords": [
+    "korean",
+    "korea",
+    "web-extract",
+    "structured-data",
+    "price-watch",
+    "change-detection",
+    "firecrawl",
+    "구조화추출",
+    "가격추적",
+    "변경감지",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/web_extract?utm_source=npm&utm_medium=lib&utm_campaign=korean-web-extract",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-web-extract.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-web-extract/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
