@@ -1,7 +1,7 @@
 {
   "name": "korean-web-extract",
   "version": "1.0.0",
-  "description": "CSS 선택자나 자연어로 원하는 값만 뽑고, 페이지 변경과 상품 가격 변동을 비교하는 Node.js 라이브러리 | Extract fields with CSS selectors or natural language, then diff pages and watch product prices.",
+  "description": "CSS 선택자나 자연어로 원하는 값만 뽑고, 페이지 변경과 상품 가격 변동을 비교하는 Node.js 라이브러리 | Extract fields with CSS selectors or natural language, then diff pages and watch product prices. | extractFields(), diffPage(), watchPrice() | APICK REST API client",
   "keywords": [
     "korean",
     "korea",
@@ -9,7 +9,6 @@
     "structured-data",
     "price-watch",
     "change-detection",
-    "firecrawl",
     "구조화추출",
     "가격추적",
     "변경감지",
